@@ -1,4 +1,4 @@
-﻿# William C. Houze
+# William C. Houze
 
 Ph.D., Syracuse University, Humanities (Joseph Conrad). Former professor and retired ERP manager. Author of AI/LLM Kindle books. Member of American Mensa. Based in Maine and Florida.
 
@@ -23,6 +23,9 @@ My catalog of 104 essays is hosted in [`Essays`](https://github.com/whouxe82/Ess
 
 Essays in this catalog are produced under the **Maestro Model**: topics, arguments, structure, review, and final approval originate with the human author, with large language models and search tools used as subordinate instruments for drafting, cross-checking, and critique.
 
+## Contact
+
+Questions, comments, or errata notes are welcome via [GitHub Issues on `Essays`](https://https://github.com) (requires a free GitHub account).
 ## License
 
 Copyright (c) 2026 William C. Houze. All material in this repository is licensed under the [Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License (CC BY-NC-ND 4.0)](https://creativecommons.org/licenses/by-nc-nd/4.0/): you may share unchanged copies with proper credit, but you may not use this material for commercial purposes or distribute modified, adapted, or translated versions. See `LICENSE` for the full legal text.
